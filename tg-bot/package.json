@@ -1,0 +1,16 @@
+{
+  "name": "p2p-exchange-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for P2P Currency Exchange",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon src/bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
